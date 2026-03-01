@@ -1,10 +1,12 @@
-# Policy-QR
+# Privacy Policy Blog
 
-Blog tĩnh hiển thị chính sách QR, xây dựng bằng Next.js + Markdown + TypeScript.
+Blog tĩnh hiển thị chính sách quyền riêng tư cho ứng dụng Pat QR, xây dựng bằng Next.js + Markdown.
 
 ## 🌐 Demo
 
-**Live:** [https://trucuit.github.io/policy-qr/](https://trucuit.github.io/policy-qr/)
+**Live:** [https://trucuit.github.io/privacy-policy-blog/](https://trucuit.github.io/privacy-policy-blog/)
+
+![Screenshot](screenshots/demo.png)
 
 ## 📋 Tính năng
 
@@ -24,8 +26,8 @@ Blog tĩnh hiển thị chính sách QR, xây dựng bằng Next.js + Markdown +
 ## ⚙️ Cài đặt
 
 ```bash
-git clone https://github.com/trucuit/policy-qr.git
-cd policy-qr
+git clone https://github.com/trucuit/privacy-policy-blog.git
+cd privacy-policy-blog
 npm install
 npm run dev
 ```
