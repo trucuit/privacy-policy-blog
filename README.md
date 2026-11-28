@@ -44,4 +44,4 @@ All rights reserved.
 
 ## 👤 Author
 
-**trung truc** — [GitHub](https://github.com/trucuit)
+[GitHub](https://github.com/trucuit)

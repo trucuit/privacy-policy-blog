@@ -136,7 +136,7 @@ export function Intro() {
           riêng tư này, vui lòng liên hệ với chúng tôi qua:
         </p>
         <ul>
-          <li>Email: [redacted-email]</li>
+          <li><a href="https://github.com/trucuit/privacy-policy-blog/issues">GitHub Issues</a></li>
         </ul>
       </div>
     </section>
